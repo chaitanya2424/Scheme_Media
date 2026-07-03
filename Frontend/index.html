@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>SchemeMedia – Government Schemes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo-wrap">
+        <span class="logo-icon">🇮🇳</span>
+        <span class="logo-text">SchemeMedia</span>
+    </div>
+    
+    <nav class="desktop-nav">
+        <button class="nav-btn active" data-tab="feed">🏠 Home</button>
+        <button class="nav-btn" data-tab="saved">🔖 Saved</button>
+        <button class="nav-btn" data-tab="notifications">🔔 Alerts</button>
+        <button class="nav-btn" data-tab="profile">👤 Profile</button>
+        <input type="text" id="userIdInput" class="user-id-input" placeholder="User ID UUID" value="11111111-1111-1111-1111-111111111111">
+        <button id="loadUserBtn" style="padding: 8px 16px; border-radius: 40px; border: none; background: #ea580c; color: white; cursor: pointer; font-weight: 600; font-size: 13px;">Login</button>
+    </nav>
+</header>
+
+<div class="content" id="content">
+    <div id="mainView"></div>
+    
+    <div id="detailView" style="display: none;"></div>
+</div>
+
+<nav class="mobile-nav">
+    <button class="mob-btn active" data-tab="feed">🏠<span>Home</span></button>
+    <button class="mob-btn" data-tab="saved">🔖<span>Saved</span></button>
+    <button class="mob-btn" data-tab="notifications">🔔<span>Alerts</span></button>
+    <button class="mob-btn" data-tab="profile">👤<span>Profile</span></button>
+</nav>
+
+<div class="chat-widget">
+    <button class="chat-btn" id="chatBtn">💬</button>
+    <div class="chat-window" id="chatWindow">
+        <div class="chat-header">
+            <span>Scheme AI Assistant</span>
+            <span class="chat-close" id="chatClose">&times;</span>
+        </div>
+        <div class="chat-body" id="chatBody">
+            <div class="chat-msg ai">Namaste! 🙏 I can search our database to find the perfect schemes for you. How can I help?</div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="chatInput" placeholder="E.g., I am a farmer in Maharashtra...">
+            <button id="chatSendBtn" class="btn-white" style="background:#ea580c; color:white; border:none; padding:10px 16px; border-radius:20px; cursor:pointer; font-weight:bold;">Send</button>
+        </div>
+    </div>
+</div>
+
+<script src="components.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
